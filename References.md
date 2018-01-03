@@ -1,4 +1,4 @@
-## GO
+## Go
 * [AlphaGo Teach](https://alphagoteach.deepmind.com/)
 
 ## Reinforcement Learning
