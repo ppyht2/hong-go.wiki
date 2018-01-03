@@ -1,3 +1,6 @@
+## GO
+* [AlphaGo Teach](https://alphagoteach.deepmind.com/)
+
 ## Reinforcement Learning
 
 * [**AlphaGo Zero**] [Mastering the game of Go without human knowledge](https://deepmind.com/documents/119/agz_unformatted_nature.pdf) Silver et al. 2017
